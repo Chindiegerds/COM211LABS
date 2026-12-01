@@ -11,7 +11,8 @@
 *.gch
 *.pch
 #vscode config
-.vscode
+.vscode/
+
 # Linker files
 *.ilk
 
